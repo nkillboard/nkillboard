@@ -1,16 +1,32 @@
-## Hi there 👋
+# nKillboard.com
+![nkill](https://i.ibb.co/BHFtdHRH/aiu-1789357131065.png)
 
-<!--
-**nkillboard/nkillboard** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<hr>
+Premier NPC killboard, ratting analytics, and PvE tools for EVE Online. Log combat and bounty tick data, track overall profits, analyze your ratting stats, and climb the leaderboards. We also offer a variety of comprehensive pilot guides, pilot tools, and industry tools.
 
-Here are some ideas to get you started:
+## Features
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Killboard Stats
+- Leaderboard
+- Enhanced Market Browser
+- Guides & Resources
+- Universe Map
+- Wallet Journal
+- Personal Assets
+- Skills & Queue
+- EVEMail Inbox
+- Industry Jobs
+- Industry Calculator
+
+For more visit [nKillboard](https//nkillboard.com)
+
+<hr>
+
+## Community and Support
+
+- Discord: [Join](https://discord.gg/xmcmJTnx6R)
+- Email: [support@nkillboard.com](mailto:support@nkillboard.com)
+- Legal: [View](https://nkillboard.com/legal)
+- FAQ: [View](https://nkillboard.com/faq)
+
+<hr>
